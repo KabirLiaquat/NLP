@@ -1,0 +1,10 @@
+Comparator,CNN only correct,Other only correct,p raw,F1 gap low,F1 gap high,p Holm,Reject at 0.05
+Naive Bayes / TF-IDF,44,8,4.039e-07,0.0108,0.0310,3.635e-06,True
+Naive Bayes / BoW,36,7,8.963e-06,0.0070,0.0267,7.170e-05,True
+Transformer,16,2,0.0013,0.0034,0.0132,0.0092,True
+Logistic Regression / BoW,15,7,0.1338,-0.0005,0.0106,0.8028,False
+Logistic Regression / TF-IDF,16,9,0.2295,-0.0015,0.0098,1.0000,False
+Linear SVM / TF-IDF,13,9,0.5235,-0.0029,0.0080,1.0000,False
+BiLSTM,11,8,0.6476,-0.0029,0.0072,1.0000,False
+Linear SVM / BoW,10,8,0.8145,-0.0037,0.0062,1.0000,False
+Causal classifier,10,8,0.8145,-0.0038,0.0059,1.0000,False

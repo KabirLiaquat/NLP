@@ -1,0 +1,25 @@
+# Local environment and cache
+.env/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# Dataset (download separately; keep acquisition instructions)
+data/*
+!data/README.md
+bitext-retail-ecommerce-llm-chatbot-training-dataset.csv
+
+# Local runs are reproducible; keep the archived Colab evidence tracked.
+warehouse_review_results/local_run/
+*.pt
+*.joblib
+*.pkl
+spark-warehouse/
+metastore_db/
+derby.log

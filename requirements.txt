@@ -1,0 +1,17 @@
+# Python 3.11 recommended. Install Java 17 separately for Spark.
+# Compatible dependency ranges; the original Colab environment was not fully locked.
+numpy>=1.26,<3
+pandas>=2.1,<3
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+scikit-learn>=1.4,<2
+scipy>=1.11,<2
+nltk>=3.8,<4
+torch>=2.1,<3
+threadpoolctl>=3.2,<4
+wordcloud>=1.9,<2
+joblib>=1.3,<2
+pyspark>=4.0,<4.1
+ipython>=8,<10
+jupyterlab>=4,<5
+ipykernel>=6,<8

@@ -1,0 +1,49 @@
+Model,Settings,Macro F1
+Naive Bayes / BoW,"ngram=(1,1), alpha=0.1",0.9590
+Naive Bayes / BoW,"ngram=(1,1), alpha=0.5",0.9576
+Naive Bayes / BoW,"ngram=(1,1), alpha=1.0",0.9535
+Naive Bayes / BoW,"ngram=(1,2), alpha=0.1",0.9595
+Naive Bayes / BoW,"ngram=(1,2), alpha=0.5",0.9578
+Naive Bayes / BoW,"ngram=(1,2), alpha=1.0",0.9558
+Naive Bayes / TF-IDF,"ngram=(1,1), alpha=0.1",0.9559
+Naive Bayes / TF-IDF,"ngram=(1,1), alpha=0.5",0.9594
+Naive Bayes / TF-IDF,"ngram=(1,1), alpha=1.0",0.9582
+Naive Bayes / TF-IDF,"ngram=(1,2), alpha=0.1",0.9588
+Naive Bayes / TF-IDF,"ngram=(1,2), alpha=0.5",0.9568
+Naive Bayes / TF-IDF,"ngram=(1,2), alpha=1.0",0.9556
+Logistic Regression / BoW,"ngram=(1,1), C=0.5",0.9782
+Logistic Regression / BoW,"ngram=(1,1), C=1.0",0.9805
+Logistic Regression / BoW,"ngram=(1,1), C=2.0",0.9810
+Logistic Regression / BoW,"ngram=(1,2), C=0.5",0.9794
+Logistic Regression / BoW,"ngram=(1,2), C=1.0",0.9806
+Logistic Regression / BoW,"ngram=(1,2), C=2.0",0.9800
+Logistic Regression / TF-IDF,"ngram=(1,1), C=0.5",0.9783
+Logistic Regression / TF-IDF,"ngram=(1,1), C=1.0",0.9812
+Logistic Regression / TF-IDF,"ngram=(1,1), C=2.0",0.9818
+Logistic Regression / TF-IDF,"ngram=(1,2), C=0.5",0.9786
+Logistic Regression / TF-IDF,"ngram=(1,2), C=1.0",0.9798
+Logistic Regression / TF-IDF,"ngram=(1,2), C=2.0",0.9803
+Linear SVM / BoW,"ngram=(1,1), C=0.5",0.9806
+Linear SVM / BoW,"ngram=(1,1), C=1.0",0.9799
+Linear SVM / BoW,"ngram=(1,1), C=2.0",0.9799
+Linear SVM / BoW,"ngram=(1,2), C=0.5",0.9814
+Linear SVM / BoW,"ngram=(1,2), C=1.0",0.9803
+Linear SVM / BoW,"ngram=(1,2), C=2.0",0.9797
+Linear SVM / TF-IDF,"ngram=(1,1), C=0.5",0.9812
+Linear SVM / TF-IDF,"ngram=(1,1), C=1.0",0.9812
+Linear SVM / TF-IDF,"ngram=(1,1), C=2.0",0.9828
+Linear SVM / TF-IDF,"ngram=(1,2), C=0.5",0.9813
+Linear SVM / TF-IDF,"ngram=(1,2), C=1.0",0.9820
+Linear SVM / TF-IDF,"ngram=(1,2), C=2.0",0.9814
+CNN,"{""kernel"": 2, ""filters"": 64}",0.9867
+CNN,"{""kernel"": 2, ""filters"": 128}",0.9862
+CNN,"{""kernel"": 3, ""filters"": 64}",0.9887
+CNN,"{""kernel"": 3, ""filters"": 128}",0.9886
+CNN,"{""kernel"": 5, ""filters"": 64}",0.9868
+CNN,"{""kernel"": 5, ""filters"": 128}",0.9879
+BiLSTM,{},0.9826
+Transformer,"{""width"": 32, ""blocks"": 1}",0.9806
+Transformer,"{""width"": 32, ""blocks"": 2}",0.9797
+Transformer,"{""width"": 64, ""blocks"": 1}",0.9776
+Transformer,"{""width"": 64, ""blocks"": 2}",0.9806
+Causal classifier,"{""width"": 64, ""blocks"": 1}",0.9839
